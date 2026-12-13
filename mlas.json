@@ -1,0 +1,1080 @@
+{
+ "assembly": 16,
+ "title": "16th Kerala Legislative Assembly",
+ "term_start": "2026-05-21",
+ "updated": "2026-12-13",
+ "source": "Compiled from public records (Wikipedia: 2026 Kerala Legislative Assembly election and 16th Kerala Assembly). Not yet cross-checked with the Kerala Niyamasabha website.",
+ "note": "Only the ministers named in the source are marked; the full council of ministers can be added in this file.",
+ "parties": {
+  "CPI(M)": {
+   "name": "Communist Party of India (Marxist)",
+   "alliance": "LDF",
+   "color": "#c81d25"
+  },
+  "CPI": {
+   "name": "Communist Party of India",
+   "alliance": "LDF",
+   "color": "#ef6b73"
+  },
+  "RJD": {
+   "name": "Rashtriya Janata Dal",
+   "alliance": "LDF",
+   "color": "#d9a400"
+  },
+  "BJP": {
+   "name": "Bharatiya Janata Party",
+   "alliance": "NDA",
+   "color": "#f28c1e"
+  },
+  "INC": {
+   "name": "Indian National Congress",
+   "alliance": "UDF",
+   "color": "#0e8ad8"
+  },
+  "IUML": {
+   "name": "Indian Union Muslim League",
+   "alliance": "UDF",
+   "color": "#0f8a52"
+  },
+  "KEC": {
+   "name": "Kerala Congress",
+   "alliance": "UDF",
+   "color": "#7c4dcc"
+  },
+  "KEC(J)": {
+   "name": "Kerala Congress (Jacob)",
+   "alliance": "UDF",
+   "color": "#a58be0"
+  },
+  "RSP": {
+   "name": "Revolutionary Socialist Party",
+   "alliance": "UDF",
+   "color": "#b4440e"
+  },
+  "RMPI": {
+   "name": "Revolutionary Marxist Party of India",
+   "alliance": "UDF",
+   "color": "#0d9488"
+  },
+  "CMP": {
+   "name": "Communist Marxist Party",
+   "alliance": "UDF",
+   "color": "#64748b"
+  },
+  "IND": {
+   "name": "Independent",
+   "alliance": "UDF",
+   "color": "#8a8f98"
+  }
+ },
+ "members": [
+  {
+   "constituency": "Manjeshwaram",
+   "district": "Kasaragod",
+   "name": "A. K. M. Ashraf",
+   "party": "IUML",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Kasaragod",
+   "district": "Kasaragod",
+   "name": "Kallatra Mahin",
+   "party": "IUML",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Udma",
+   "district": "Kasaragod",
+   "name": "Neelakandan",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Kanhangad",
+   "district": "Kasaragod",
+   "name": "Govindan Pallikappil",
+   "party": "CPI",
+   "alliance": "LDF"
+  },
+  {
+   "constituency": "Thrikaripur",
+   "district": "Kasaragod",
+   "name": "Sandeep Varier",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Payyanur",
+   "district": "Kannur",
+   "name": "V. Kunhikrishnan",
+   "party": "IND",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Kalliasseri",
+   "district": "Kannur",
+   "name": "M. Vijin",
+   "party": "CPI(M)",
+   "alliance": "LDF"
+  },
+  {
+   "constituency": "Taliparamba",
+   "district": "Kannur",
+   "name": "T K Govindan Master",
+   "party": "IND",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Irikkur",
+   "district": "Kannur",
+   "name": "Sajeev Joseph",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Azhikode",
+   "district": "Kannur",
+   "name": "K. V. Sumesh",
+   "party": "CPI(M)",
+   "alliance": "LDF"
+  },
+  {
+   "constituency": "Kannur",
+   "district": "Kannur",
+   "name": "T.O Mohanan",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Dharmadom",
+   "district": "Kannur",
+   "name": "Pinarayi Vijayan",
+   "party": "CPI(M)",
+   "alliance": "LDF",
+   "roles": [
+    "Leader of the Opposition"
+   ]
+  },
+  {
+   "constituency": "Thalassery",
+   "district": "Kannur",
+   "name": "Karayi Rajan",
+   "party": "CPI(M)",
+   "alliance": "LDF"
+  },
+  {
+   "constituency": "Kuthuparamba",
+   "district": "Kannur",
+   "name": "P. K. Praveen",
+   "party": "RJD",
+   "alliance": "LDF"
+  },
+  {
+   "constituency": "Mattanur",
+   "district": "Kannur",
+   "name": "V. K. Sanoj",
+   "party": "CPI(M)",
+   "alliance": "LDF"
+  },
+  {
+   "constituency": "Peravoor",
+   "district": "Kannur",
+   "name": "Sunny Joseph",
+   "party": "INC",
+   "alliance": "UDF",
+   "roles": [
+    "Minister (Electricity, Environment and Parliamentary Affairs)"
+   ]
+  },
+  {
+   "constituency": "Mananthavady",
+   "district": "Wayanad",
+   "name": "Usha Vijayan",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Sulthan Bathery",
+   "district": "Wayanad",
+   "name": "I. C. Balakrishnan",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Kalpetta",
+   "district": "Wayanad",
+   "name": "T. Siddique",
+   "party": "INC",
+   "alliance": "UDF",
+   "roles": [
+    "Minister (Agriculture)"
+   ]
+  },
+  {
+   "constituency": "Vatakara",
+   "district": "Kozhikode",
+   "name": "K. K. Rema",
+   "party": "RMPI",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Kuttiady",
+   "district": "Kozhikode",
+   "name": "Parakkal Abdulla",
+   "party": "IUML",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Nadapuram",
+   "district": "Kozhikode",
+   "name": "K. M. Abhijith",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Koyilandy",
+   "district": "Kozhikode",
+   "name": "K. Praveen Kumar",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Perambra",
+   "district": "Kozhikode",
+   "name": "Fathima Thahiliya",
+   "party": "IUML",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Balussery",
+   "district": "Kozhikode",
+   "name": "V. T. Sooraj",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Elathur",
+   "district": "Kozhikode",
+   "name": "Vidya Balakrishnan",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Kozhikode North",
+   "district": "Kozhikode",
+   "name": "K. Jayanth",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Kozhikode South",
+   "district": "Kozhikode",
+   "name": "Fyzal Babu",
+   "party": "IUML",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Beypore",
+   "district": "Kozhikode",
+   "name": "P. A. Mohammed Riyas",
+   "party": "CPI(M)",
+   "alliance": "LDF"
+  },
+  {
+   "constituency": "Kunnamangalam",
+   "district": "Kozhikode",
+   "name": "M. A. Razak Master",
+   "party": "IUML",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Koduvally",
+   "district": "Kozhikode",
+   "name": "P. K. Firos",
+   "party": "IUML",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Thiruvambady",
+   "district": "Kozhikode",
+   "name": "C. K. Kasim",
+   "party": "IUML",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Kondotty",
+   "district": "Malappuram",
+   "name": "T. P Ashrafali",
+   "party": "IUML",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Eranad",
+   "district": "Malappuram",
+   "name": "P. K. Basheer",
+   "party": "IUML",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Nilambur",
+   "district": "Malappuram",
+   "name": "Aryadan Shoukath",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Wandoor",
+   "district": "Malappuram",
+   "name": "A. P. Anil Kumar",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Manjeri",
+   "district": "Malappuram",
+   "name": "M. Rahmathulla",
+   "party": "IUML",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Perinthalmanna",
+   "district": "Malappuram",
+   "name": "Najeeb Kanthapuram",
+   "party": "IUML",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Mankada",
+   "district": "Malappuram",
+   "name": "Manjalamkuzhi Ali",
+   "party": "IUML",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Malappuram",
+   "district": "Malappuram",
+   "name": "P. K. Kunhalikutty",
+   "party": "IUML",
+   "alliance": "UDF",
+   "roles": [
+    "Minister (Industries and IT)"
+   ]
+  },
+  {
+   "constituency": "Vengara",
+   "district": "Malappuram",
+   "name": "K. M. Shaji",
+   "party": "IUML",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Vallikkunnu",
+   "district": "Malappuram",
+   "name": "T. V. Ibrahim",
+   "party": "IUML",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Tirurangadi",
+   "district": "Malappuram",
+   "name": "P. M. A. Sameer",
+   "party": "IUML",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Tanur",
+   "district": "Malappuram",
+   "name": "P. K. Navas",
+   "party": "IUML",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Tirur",
+   "district": "Malappuram",
+   "name": "Kurukkoli Moideen",
+   "party": "IUML",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Kottakkal",
+   "district": "Malappuram",
+   "name": "K. K. Abid Hussain Thangal",
+   "party": "IUML",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Thavanur",
+   "district": "Malappuram",
+   "name": "V. S Joy",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Ponnani",
+   "district": "Malappuram",
+   "name": "K. P Noushad Ali",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Thrithala",
+   "district": "Palakkad",
+   "name": "V. T. Balram",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Pattambi",
+   "district": "Palakkad",
+   "name": "Muhammed Muhsin",
+   "party": "CPI",
+   "alliance": "LDF"
+  },
+  {
+   "constituency": "Shornur",
+   "district": "Palakkad",
+   "name": "P. Mammikutty",
+   "party": "CPI(M)",
+   "alliance": "LDF"
+  },
+  {
+   "constituency": "Ottapalam",
+   "district": "Palakkad",
+   "name": "K. Premkumar",
+   "party": "CPI(M)",
+   "alliance": "LDF"
+  },
+  {
+   "constituency": "Kongad",
+   "district": "Palakkad",
+   "name": "K. A. Thulasi",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Mannarkkad",
+   "district": "Palakkad",
+   "name": "N. Samsudheen",
+   "party": "IUML",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Malampuzha",
+   "district": "Palakkad",
+   "name": "A. Prabhakaran",
+   "party": "CPI(M)",
+   "alliance": "LDF"
+  },
+  {
+   "constituency": "Palakkad",
+   "district": "Palakkad",
+   "name": "Ramesh Pisharody",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Tarur",
+   "district": "Palakkad",
+   "name": "Sumod",
+   "party": "CPI(M)",
+   "alliance": "LDF"
+  },
+  {
+   "constituency": "Chittur",
+   "district": "Palakkad",
+   "name": "Sumesh Achuthan",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Nenmara",
+   "district": "Palakkad",
+   "name": "K. Preman",
+   "party": "CPI(M)",
+   "alliance": "LDF"
+  },
+  {
+   "constituency": "Alathur",
+   "district": "Palakkad",
+   "name": "T. M. Sasi",
+   "party": "CPI(M)",
+   "alliance": "LDF"
+  },
+  {
+   "constituency": "Chelakkara",
+   "district": "Thrissur",
+   "name": "U. R. Pradeep",
+   "party": "CPI(M)",
+   "alliance": "LDF"
+  },
+  {
+   "constituency": "Kunnamkulam",
+   "district": "Thrissur",
+   "name": "A. C. Moideen",
+   "party": "CPI(M)",
+   "alliance": "LDF"
+  },
+  {
+   "constituency": "Guruvayur",
+   "district": "Thrissur",
+   "name": "N. K. Akbar",
+   "party": "CPI(M)",
+   "alliance": "LDF"
+  },
+  {
+   "constituency": "Manalur",
+   "district": "Thrissur",
+   "name": "C. Raveendranath",
+   "party": "CPI(M)",
+   "alliance": "LDF"
+  },
+  {
+   "constituency": "Wadakkanchery",
+   "district": "Thrissur",
+   "name": "Xavier Chittilappilly",
+   "party": "CPI(M)",
+   "alliance": "LDF"
+  },
+  {
+   "constituency": "Ollur",
+   "district": "Thrissur",
+   "name": "K. Rajan",
+   "party": "CPI",
+   "alliance": "LDF"
+  },
+  {
+   "constituency": "Thrissur",
+   "district": "Thrissur",
+   "name": "Rajan Pallan",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Nattika",
+   "district": "Thrissur",
+   "name": "Geetha Gopi",
+   "party": "CPI",
+   "alliance": "LDF"
+  },
+  {
+   "constituency": "Kaipamangalam",
+   "district": "Thrissur",
+   "name": "K. K. Valsaraj",
+   "party": "CPI",
+   "alliance": "LDF"
+  },
+  {
+   "constituency": "Irinjalakuda",
+   "district": "Thrissur",
+   "name": "Thomas Unniyadan",
+   "party": "KEC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Puthukkad",
+   "district": "Thrissur",
+   "name": "K. K. Ramachandran",
+   "party": "CPI(M)",
+   "alliance": "LDF"
+  },
+  {
+   "constituency": "Chalakudy",
+   "district": "Thrissur",
+   "name": "T. J. Saneesh Kumar Joseph",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Kodungallur",
+   "district": "Thrissur",
+   "name": "O. J. Janeesh",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Perumbavoor",
+   "district": "Ernakulam",
+   "name": "Manoj Moothedan",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Angamaly",
+   "district": "Ernakulam",
+   "name": "Roji M. John",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Aluva",
+   "district": "Ernakulam",
+   "name": "Anwar Sadath",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Kalamassery",
+   "district": "Ernakulam",
+   "name": "V. E. Abdul Gafoor",
+   "party": "IUML",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Paravur",
+   "district": "Ernakulam",
+   "name": "V. D. Satheesan",
+   "party": "INC",
+   "alliance": "UDF",
+   "roles": [
+    "Chief Minister",
+    "Leader of the House"
+   ]
+  },
+  {
+   "constituency": "Vypin",
+   "district": "Ernakulam",
+   "name": "Tony Chammany",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Kochi",
+   "district": "Ernakulam",
+   "name": "Mohammad Shiyas",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Thrippunithura",
+   "district": "Ernakulam",
+   "name": "Deepak Joy",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Ernakulam",
+   "district": "Ernakulam",
+   "name": "T. J. Vinod",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Thrikkakara",
+   "district": "Ernakulam",
+   "name": "Uma Thomas",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Kunnathunad",
+   "district": "Ernakulam",
+   "name": "V. P. Sajeendran",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Piravom",
+   "district": "Ernakulam",
+   "name": "Anoop Jacob",
+   "party": "KEC(J)",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Muvattupuzha",
+   "district": "Ernakulam",
+   "name": "Mathew Kuzhalnadan",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Kothamangalam",
+   "district": "Ernakulam",
+   "name": "Shibu Thekkumpuram",
+   "party": "KEC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Devikulam",
+   "district": "Idukki",
+   "name": "F. Raja",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Udumbanchola",
+   "district": "Idukki",
+   "name": "Senapathy Venu",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Thodupuzha",
+   "district": "Idukki",
+   "name": "Apu John Joseph",
+   "party": "KEC",
+   "alliance": "UDF",
+   "roles": [
+    "Government Chief Whip"
+   ]
+  },
+  {
+   "constituency": "Idukki",
+   "district": "Idukki",
+   "name": "Roy K Paulose",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Peerumade",
+   "district": "Idukki",
+   "name": "Cyriac Thomas",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Pala",
+   "district": "Kottayam",
+   "name": "Mani C. Kappan",
+   "party": "IND",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Kaduthuruthy",
+   "district": "Kottayam",
+   "name": "Mons Joseph",
+   "party": "KEC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Vaikom",
+   "district": "Kottayam",
+   "name": "K. Binimon",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Ettumanoor",
+   "district": "Kottayam",
+   "name": "Nattakom Suresh",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Kottayam",
+   "district": "Kottayam",
+   "name": "Thiruvanchoor Radhakrishnan",
+   "party": "INC",
+   "alliance": "UDF",
+   "roles": [
+    "Speaker"
+   ]
+  },
+  {
+   "constituency": "Puthuppally",
+   "district": "Kottayam",
+   "name": "Chandy Oommen",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Changanassery",
+   "district": "Kottayam",
+   "name": "Vinu Job Kuzhimannil",
+   "party": "KEC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Kanjirappally",
+   "district": "Kottayam",
+   "name": "Rony K Baby",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Poonjar",
+   "district": "Kottayam",
+   "name": "Sebastian M. J.",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Aroor",
+   "district": "Alappuzha",
+   "name": "Shanimol Osman",
+   "party": "INC",
+   "alliance": "UDF",
+   "roles": [
+    "Deputy Speaker"
+   ]
+  },
+  {
+   "constituency": "Cherthala",
+   "district": "Alappuzha",
+   "name": "P. Prasad",
+   "party": "CPI",
+   "alliance": "LDF"
+  },
+  {
+   "constituency": "Alappuzha",
+   "district": "Alappuzha",
+   "name": "A.D.Thomas",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Ambalappuzha",
+   "district": "Alappuzha",
+   "name": "G. Sudhakaran",
+   "party": "IND",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Kuttanad",
+   "district": "Alappuzha",
+   "name": "Reji Cheriyan",
+   "party": "KEC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Haripad",
+   "district": "Alappuzha",
+   "name": "Ramesh Chennithala",
+   "party": "INC",
+   "alliance": "UDF",
+   "roles": [
+    "Minister (Home)"
+   ]
+  },
+  {
+   "constituency": "Kayamkulam",
+   "district": "Alappuzha",
+   "name": "M. Liju",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Mavelikara",
+   "district": "Alappuzha",
+   "name": "M. S. Arun Kumar",
+   "party": "CPI(M)",
+   "alliance": "LDF"
+  },
+  {
+   "constituency": "Chengannur",
+   "district": "Alappuzha",
+   "name": "Saji Cherian",
+   "party": "CPI(M)",
+   "alliance": "LDF"
+  },
+  {
+   "constituency": "Thiruvalla",
+   "district": "Pathanamthitta",
+   "name": "Varghese Mammen",
+   "party": "KEC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Ranni",
+   "district": "Pathanamthitta",
+   "name": "Pazhakulam Madhu",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Aranmula",
+   "district": "Pathanamthitta",
+   "name": "Abin Varkey",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Konni",
+   "district": "Pathanamthitta",
+   "name": "K. U. Jenish Kumar",
+   "party": "CPI(M)",
+   "alliance": "LDF"
+  },
+  {
+   "constituency": "Adoor",
+   "district": "Pathanamthitta",
+   "name": "C. V. Santhakumar",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Karunagappally",
+   "district": "Kollam",
+   "name": "C. R. Mahesh",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Chavara",
+   "district": "Kollam",
+   "name": "Shibu Baby John",
+   "party": "RSP",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Kunnathur",
+   "district": "Kollam",
+   "name": "Ullas Kovur",
+   "party": "RSP",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Kottarakkara",
+   "district": "Kollam",
+   "name": "K. N. Balagopal",
+   "party": "CPI(M)",
+   "alliance": "LDF"
+  },
+  {
+   "constituency": "Pathanapuram",
+   "district": "Kollam",
+   "name": "Jyothi Kumar Chamakkala",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Punalur",
+   "district": "Kollam",
+   "name": "C. Ajayaprasad",
+   "party": "CPI",
+   "alliance": "LDF"
+  },
+  {
+   "constituency": "Chadayamangalam",
+   "district": "Kollam",
+   "name": "M. M. Naseer",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Kundara",
+   "district": "Kollam",
+   "name": "P. C. Vishnunadh",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Kollam",
+   "district": "Kollam",
+   "name": "Bindu Krishna",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Eravipuram",
+   "district": "Kollam",
+   "name": "Vishnu Mohan",
+   "party": "RSP",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Chathannoor",
+   "district": "Kollam",
+   "name": "B. B. Gopakumar",
+   "party": "BJP",
+   "alliance": "NDA"
+  },
+  {
+   "constituency": "Varkala",
+   "district": "Thiruvananthapuram",
+   "name": "V. Joy",
+   "party": "CPI(M)",
+   "alliance": "LDF"
+  },
+  {
+   "constituency": "Attingal",
+   "district": "Thiruvananthapuram",
+   "name": "O. S. Ambika",
+   "party": "CPI(M)",
+   "alliance": "LDF"
+  },
+  {
+   "constituency": "Chirayinkeezhu",
+   "district": "Thiruvananthapuram",
+   "name": "Ramya Haridas",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Nedumangad",
+   "district": "Thiruvananthapuram",
+   "name": "G. R. Anil",
+   "party": "CPI",
+   "alliance": "LDF"
+  },
+  {
+   "constituency": "Vamanapuram",
+   "district": "Thiruvananthapuram",
+   "name": "Sudheersha Palode",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Kazhakkoottam",
+   "district": "Thiruvananthapuram",
+   "name": "V. Muraleedharan",
+   "party": "BJP",
+   "alliance": "NDA"
+  },
+  {
+   "constituency": "Vattiyoorkavu",
+   "district": "Thiruvananthapuram",
+   "name": "K. Muraleedharan",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Thiruvananthapuram",
+   "district": "Thiruvananthapuram",
+   "name": "C. P. John",
+   "party": "CMP",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Nemom",
+   "district": "Thiruvananthapuram",
+   "name": "Rajeev Chandrasekhar",
+   "party": "BJP",
+   "alliance": "NDA"
+  },
+  {
+   "constituency": "Aruvikkara",
+   "district": "Thiruvananthapuram",
+   "name": "G. Steephen",
+   "party": "CPI(M)",
+   "alliance": "LDF"
+  },
+  {
+   "constituency": "Parassala",
+   "district": "Thiruvananthapuram",
+   "name": "C. K. Hareendran",
+   "party": "CPI(M)",
+   "alliance": "LDF"
+  },
+  {
+   "constituency": "Kattakkada",
+   "district": "Thiruvananthapuram",
+   "name": "M. R. Baiju",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Kovalam",
+   "district": "Thiruvananthapuram",
+   "name": "M. Vincent",
+   "party": "INC",
+   "alliance": "UDF"
+  },
+  {
+   "constituency": "Neyyattinkara",
+   "district": "Thiruvananthapuram",
+   "name": "N. Sakthan",
+   "party": "INC",
+   "alliance": "UDF"
+  }
+ ]
+}
